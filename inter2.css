@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Class Selector</title>
+    <style>
+        .heading {
+            color: green;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .para {
+            color: navy;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="heading">Welcome to CVR College</h1>
+
+    <p class="para">
+        CVR College of Engineering is one of the leading engineering colleges in Telangana.
+    </p>
+
+</body>
+</html>
